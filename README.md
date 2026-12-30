@@ -2,7 +2,7 @@
 
 ![Team Tool Costs](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/team-tool-costs/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/team-tool-costs/)** · [发布版本](https://github.com/wenjun-uni/team-tool-costs/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/team-tool-costs/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/team-tool-costs/)** · [发布版本](https://github.com/wenjun-uni/team-tool-costs/releases)
 
 用一组可复测的任务，判断团队试用新工具后能节约多少时间。页面提供需求选择、沟通演练、质量检查、成本计算和一周试用计划。
 

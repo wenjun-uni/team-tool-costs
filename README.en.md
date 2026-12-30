@@ -2,7 +2,7 @@
 
 ![Team Tool Costs](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/team-tool-costs/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/team-tool-costs/)** · [Releases](https://github.com/wenjun-uni/team-tool-costs/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/team-tool-costs/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/team-tool-costs/)** · [Releases](https://github.com/wenjun-uni/team-tool-costs/releases)
 
 Estimate the value of time saved during a tool trial. Pair a repeatable task with a quality threshold, rehearse the discussion and plan a week of evaluation.
 
